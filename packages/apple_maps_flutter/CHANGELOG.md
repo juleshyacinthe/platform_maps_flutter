@@ -1,3 +1,10 @@
+## 1.4.0+spm.1
+
+* Swift Package Manager support: sources moved to `ios/apple_maps_flutter/Sources/apple_maps_flutter` with a `Package.swift`; the CocoaPods podspec points to the same sources.
+* The Objective-C registrar is removed; `SwiftAppleMapsFlutterPlugin` is registered directly as the plugin class.
+* Add the `import Flutter` statements SPM requires (CocoaPods exposed Flutter module-wide).
+* No behaviour change.
+
 # Changelog
 
 ## 1.4.0
